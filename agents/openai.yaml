@@ -1,0 +1,3 @@
+﻿display_name: Deep Reading
+short_description: "Deep read academic papers, produce 6-dimension HTML analysis reports"
+default_prompt: "Deep read this paper and generate HTML analysis"
